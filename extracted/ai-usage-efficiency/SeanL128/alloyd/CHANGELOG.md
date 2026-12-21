@@ -1,0 +1,80 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
+[Semantic Versioning](https://semver.org/).
+
+## [0.3.3] - 2026-12-16
+
+### Fixed
+- A grunt or reviewer job whose runner dies (SIGKILL, crash) no longer leaves its vendor running unseen. The next read of the job list stops the vendor and marks the job `lost` with the reason. Before, the vendor ran on with no time limit while the job read `lost` and its cap slot was free.
+- Verify runs inside a grunt or reviewer job are on the job record, so a cancel or that cleanup reaches them too.
+- Cancelling a `lost` job stops any of its processes still alive. The job stays `lost`.
+- A pid whose start time `ps` can't report counts as alive, so the job is not marked `lost` by mistake, and alloyd never signals it.
+
+### Changed
+- README version badge is current again.
+
+## [0.3.2] - 2026-12-08
+
+### Fixed
+- A cancelled job stays `cancelled`. A writer that read the record just before a cancel could save its stale copy over the cancel, and the job then read `running` or `lost`. Every record write now checks the cancel marker before and after it lands.
+- A job cancelled after its delegate finished keeps its files, diff stat and verify result. The cancelled notice shows them, and a hook cancel no longer suppresses the notice of a job that left edits or finished first.
+- A cancel kills the job's processes even when another writer already marked the record cancelled.
+- A background `dispatch` cancelled before its vendor or verify run started stops that run as soon as it spawns.
+- A failed job a cancel reached is never re-run on Claude.
+- A cancel keeps its own time and reason when the job finishes after it.
+- `dispatch_cancel` refuses a job id with path parts.
+
+### Changed
+- Claiming delivery no longer writes the job record; the `.delivered` marker alone records the claim.
+
+## [0.3.1] - 2026-12-08
+
+### Added
+- `$.alloyd.jobs()`: the Agent calls alloyd routed in this session, running and finished (id, subagentType, description, vendor, model, effort, status, startedAt, endedAt, cwd). A job whose runner died reads `lost`. Cached about 10 s, dropped at each launch. MCP dispatch jobs carry no session id and are not listed. The `AlloydJob` type is in `types/index.d.ts`.
+
+### Fixed
+- A killed pre-review check now reads "no exit code: killed or failed to start" in the reviewer prompt and report, not "exit null".
+- The first line of a diff stat keeps its leading space.
+
+### Docs
+- A `Verify:` line holds the command alone; alloyd runs the whole line in a shell, so prose after it breaks the run.
+- Failure modes note that verify runs in the host shell, outside the vendor sandbox.
+
+## [0.3.0] - 2026-12-08
+
+### Added
+- The `dispatch` brief takes an optional `verify` shell command. alloyd runs it itself (after the dispatch for writing roles, before it for read-only roles) and opens the result with an `[alloyd check]` line: the verify exit code and a `git diff --stat` summary with deletions flagged. A writing dispatch with no `verify` is marked UNVERIFIED.
+
+## [0.2.1] - 2026-12-08
+
+### Fixed
+- A failed intercepted call is re-run on Claude only when Codex ran no shell commands. Shell edits leave no file-change event and, outside the repo, no trace in the tree snapshot, so the call could run twice.
+- Job reports count Codex's shell commands next to the patched-file count.
+
+### Changed
+- The `status` JSON field `ageSeconds` is now `durationSeconds`: it always held the run's duration.
+
+## [0.2.0] - 2026-12-08
+
+### Added
+- Subagent interception in Claude Code: `grunt` and `reviewer` subagent calls go to Codex when Codex has more headroom, with the brief's `Verify:` command re-run by alloyd and a failed call with no edits re-run on Claude.
+- A Codex badge on routed subagent rows and a Codex meter row above the prompt.
+- Job records under `~/.claude/alloyd/jobs/`, shared by intercepted calls and MCP background dispatches, plus the `dispatch_cancel` MCP tool.
+- `grunt` default role, and the `intercept`, `holdPercent` and `maxCodexJobs` config keys; roles can set `write: false` and `prefer: "other"`.
+- `--cwd` for `alloyd dispatch`.
+- Warnings when a band's Codex model is missing or legacy, or the config's calibration date is over 90 days old.
+
+### Changed
+- The ambient rule now tells the model to delegate as usual instead of choosing between dispatching and keeping work in-session.
+- A route that lands on the driving CLI answers "keep this in-session" instead of spawning a copy of itself.
+- Dispatch output is capped at 6 KB, with the full log written to `~/.claude/alloyd/logs/`.
+
+## [0.1.3] - 2026-12-08
+
+### Added
+- A usage writer that refreshes Claude's usage in every session, desktop and web app included.
+
+### Changed
+- Default bands recalibrated to current models.

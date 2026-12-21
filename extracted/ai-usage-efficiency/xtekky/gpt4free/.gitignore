@@ -1,0 +1,33 @@
+dist
+__pycache__
+generated_media
+site-packages
+node_modules
+.wrangler/
+g4f.egg-info
+models
+pyvenv.cfg
+lib64
+/.idea
+container/
+g4f.exe
+har_and_cookies
+playground
+.vscode
+.gradle
+windows
+assets
+.wwebjs_cache
+build
+!/projects/android/app/src/main/java/dev/g4f/android/container/
+# Gradle/CMake native build cache; it stores absolute local paths and breaks
+# CI builds when committed. AGP regenerates it from src/main/cpp/CMakeLists.txt.
+/projects/android/app/.cxx/
+# PRoot/loader binaries are extracted from pinned .deb files at build time.
+/projects/android/app/src/main/jniLibs/
+# Polli's Go embeds are generated from bin/ by g4f-go/sync-assets.sh.
+/g4f-go/polli/assets/
+g4f.dev
+# Android signing keys must never be committed
+*.jks
+*.keystore
