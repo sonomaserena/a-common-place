@@ -12,6 +12,10 @@ Twenty-two register entries on agent harnesses, skill and plugin formats, MCP se
 
 Nine pinned source trees and five external references for naming, phonetics and sound symbolism. [Machine-readable records](index/collections/phonesthetic.json)
 
+## [AI usage efficiency](AI-USAGE-EFFICIENCY.md)
+
+Fourteen pinned repository records covering context compression, usage monitoring and multi-provider routing. [Machine-readable register](index/collections/ai-usage-efficiency.json). Source acquisition and reference-only scope are tracked separately; no tools installed or tested.
+
 ## Anthropic Skill Creator
 
 **Tags:** skill-authoring, human-review, evaluations, trigger-optimization, Skill House

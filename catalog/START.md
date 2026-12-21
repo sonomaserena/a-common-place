@@ -16,6 +16,7 @@ This is the compact entrypoint for ChatGPT, Claude, Codex, Claude Code and other
 
 | Need | File |
 |---|---|
+| AI token economy, context compression, usage limits and authorized routing | [AI usage efficiency](AI-USAGE-EFFICIENCY.md) · [pinned register](index/collections/ai-usage-efficiency.json) |
 | Repository audits, documentation and machine-readiness | [Repository Compiler](../resources/repository-compiler/README.md) |
 | Reviewed resources added after the foundation edition | [Machine-readable additions](../library/additions.json) |
 | Quick inventory and shard directory | [manifest](index/manifest.json) |
