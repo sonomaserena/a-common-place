@@ -2,7 +2,7 @@
   "schema_version": 1,
   "collection": "AI Usage Efficiency",
   "reviewed_on": "2026-12-21",
-  "status_note": "The provenance ledger, if present, is authoritative for snapshot availability. External references retain pinned upstream links; no account access, installation, runtime or savings is verified.",
+  "status_note": "Eleven exact tracked-tree snapshots verified against pinned upstream trees; three pinned references only. No account access, installation, runtime or savings is verified.",
   "provenance": "extracted/AI-USAGE-EFFICIENCY.PROVENANCE.tsv",
   "records": [
     {
@@ -12,8 +12,8 @@
       "description": "Compresses CLI command output for coding agents.",
       "limitations": "Reported 60–90% savings for selected common development commands; not whole-plan savings.",
       "license": "Apache-2.0; engine and proxy BUSL-1.1 (redistribution permitted; commercial/hosted use restrictions)",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "rtk-ai/rtk",
         "branch": "develop",
@@ -29,9 +29,12 @@
         ],
         "tracked_blobs": 1028,
         "tracked_bytes": 14726241,
-        "planned_path": "extracted/ai-usage-efficiency/rtk-ai/rtk"
+        "path": "extracted/ai-usage-efficiency/rtk-ai/rtk",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/rtk-ai/rtk",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/rtk-ai/rtk/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -42,8 +45,8 @@
       "description": "Keeps large tool outputs out of agent context using local sandbox/index/search.",
       "limitations": "Reported byte reduction is not equivalent to subscription quota savings; hosted gateway is separate.",
       "license": "ELv2; bundled fonts OFL-1.1; retain notices; hosted-service and license-key restrictions",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "mksglu/context-mode",
         "branch": "main",
@@ -60,9 +63,12 @@
         ],
         "tracked_blobs": 889,
         "tracked_bytes": 30469622,
-        "planned_path": "extracted/ai-usage-efficiency/mksglu/context-mode"
+        "path": "extracted/ai-usage-efficiency/mksglu/context-mode",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/mksglu/context-mode",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/mksglu/context-mode/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -73,8 +79,8 @@
       "description": "Compresses tool output, logs, files, retrieval chunks before inference.",
       "limitations": "Published metrics are workload-dependent; inspect fidelity and OAuth plugin before adoption.",
       "license": "Apache-2.0; nested commitlint MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "headroomlabs-ai/headroom",
         "branch": "main",
@@ -91,9 +97,12 @@
         ],
         "tracked_blobs": 3070,
         "tracked_bytes": 81115010,
-        "planned_path": "extracted/ai-usage-efficiency/headroomlabs-ai/headroom"
+        "path": "extracted/ai-usage-efficiency/headroomlabs-ai/headroom",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/headroomlabs-ai/headroom",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/headroomlabs-ai/headroom/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -104,8 +113,8 @@
       "description": "Concise-response skill and coding-agent output compression tooling.",
       "limitations": "Terse output may lose explanatory detail; benchmark setup is not necessarily shipped defaults.",
       "license": "Apache-2.0, MIT and Go BSD notices",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "JuliusBrussee/caveman",
         "branch": "main",
@@ -159,9 +168,12 @@
         ],
         "tracked_blobs": 1950,
         "tracked_bytes": 28465001,
-        "planned_path": "extracted/ai-usage-efficiency/JuliusBrussee/caveman"
+        "path": "extracted/ai-usage-efficiency/JuliusBrussee/caveman",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/JuliusBrussee/caveman",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/JuliusBrussee/caveman/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -172,8 +184,8 @@
       "description": "Tracks context usage; offers fresh-start, document digest, task state and cheaper subagent patterns.",
       "limitations": "API cost claims do not establish consumer-plan savings or model availability.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "egorfedorov/claude-context-optimizer",
         "branch": "main",
@@ -187,9 +199,12 @@
         ],
         "tracked_blobs": 92,
         "tracked_bytes": 826026,
-        "planned_path": "extracted/ai-usage-efficiency/egorfedorov/claude-context-optimizer"
+        "path": "extracted/ai-usage-efficiency/egorfedorov/claude-context-optimizer",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/egorfedorov/claude-context-optimizer",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/egorfedorov/claude-context-optimizer/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -200,8 +215,8 @@
       "description": "Multi-provider routing with fallback and compression.",
       "limitations": "Provider access, credentials, model provenance and terms require review; no guarantee of free official capacity.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "decolua/9router",
         "branch": "master",
@@ -216,9 +231,12 @@
         ],
         "tracked_blobs": 2124,
         "tracked_bytes": 17929899,
-        "planned_path": "extracted/ai-usage-efficiency/decolua/9router"
+        "path": "extracted/ai-usage-efficiency/decolua/9router",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/decolua/9router",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/decolua/9router/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -229,8 +247,8 @@
       "description": "Collection of unofficial model-provider integrations.",
       "limitations": "High-risk provider authenticity, account credentials, privacy and terms; research only, do not adopt without security and authorization review.",
       "license": "GPL-3.0; bundled third-party notices retained",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "xtekky/gpt4free",
         "branch": "main",
@@ -246,9 +264,12 @@
         ],
         "tracked_blobs": 1002,
         "tracked_bytes": 21564564,
-        "planned_path": "extracted/ai-usage-efficiency/xtekky/gpt4free"
+        "path": "extracted/ai-usage-efficiency/xtekky/gpt4free",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/xtekky/gpt4free",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/xtekky/gpt4free/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -259,8 +280,8 @@
       "description": "Balances coding work across one's own Claude and ChatGPT subscriptions.",
       "limitations": "Both providers continue metering; total compute can rise. Verify authorized CLI configuration.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "SeanL128/alloyd",
         "branch": "main",
@@ -274,9 +295,12 @@
         ],
         "tracked_blobs": 88,
         "tracked_bytes": 1822490,
-        "planned_path": "extracted/ai-usage-efficiency/SeanL128/alloyd"
+        "path": "extracted/ai-usage-efficiency/SeanL128/alloyd",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/SeanL128/alloyd",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/SeanL128/alloyd/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -287,8 +311,8 @@
       "description": "Moves a coding request to a separate ASU CreateAI project when the original provider reports quota exhaustion.",
       "limitations": "Requires independently authorized CreateAI access and its own quota; no grant of official extra subscription tokens.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "Rich627/asu-unlimited-tokens",
         "branch": "main",
@@ -302,9 +326,12 @@
         ],
         "tracked_blobs": 38,
         "tracked_bytes": 234816,
-        "planned_path": "extracted/ai-usage-efficiency/Rich627/asu-unlimited-tokens"
+        "path": "extracted/ai-usage-efficiency/Rich627/asu-unlimited-tokens",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/Rich627/asu-unlimited-tokens",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/Rich627/asu-unlimited-tokens/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -408,8 +435,8 @@
       "description": "Exports and transfers conversation context between supported AI websites.",
       "limitations": "Review browser permissions, conversation privacy and any optional API transfer.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "Vineetpandey0/Context-Sync",
         "branch": "main",
@@ -423,9 +450,12 @@
         ],
         "tracked_blobs": 16,
         "tracked_bytes": 899722,
-        "planned_path": "extracted/ai-usage-efficiency/Vineetpandey0/Context-Sync"
+        "path": "extracted/ai-usage-efficiency/Vineetpandey0/Context-Sync",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/Vineetpandey0/Context-Sync",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/Vineetpandey0/Context-Sync/Readme.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -436,8 +466,8 @@
       "description": "Shows estimated or provider-reported usage meters and reset countdowns across platforms.",
       "limitations": "Does not increase allowance; review permissions and endpoint compatibility.",
       "license": "MIT",
-      "scope": "pinned_snapshot_requested",
-      "status": "pending_acquisition",
+      "scope": "pinned_snapshot",
+      "status": "exact_tracked_tree_verified",
       "source": {
         "repository": "diegoparras/tokenyou",
         "branch": "main",
@@ -451,9 +481,12 @@
         ],
         "tracked_blobs": 86,
         "tracked_bytes": 655751,
-        "planned_path": "extracted/ai-usage-efficiency/diegoparras/tokenyou"
+        "path": "extracted/ai-usage-efficiency/diegoparras/tokenyou",
+        "library_revision": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+        "library_url": "https://github.com/sonomaserena/a-common-place/tree/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/diegoparras/tokenyou",
+        "library_readme_url": "https://github.com/sonomaserena/a-common-place/blob/42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841/extracted/ai-usage-efficiency/diegoparras/tokenyou/README.md"
       },
-      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed.",
+      "evidence": "Pinned upstream README, repository metadata, tree inventory and visible license notices reviewed; no code installed or executed. Imported subtree SHA independently checked against the upstream Git tree.",
       "tested": false,
       "approved": false
     },
@@ -482,5 +515,9 @@
       "tested": false,
       "approved": false
     }
-  ]
+  ],
+  "acquisition_commit": "42da2dd93ff55fa7dbdec9ce1a20ddd2362d3841",
+  "verified_snapshot_count": 11,
+  "reference_count": 3,
+  "verified_tracked_blobs": 10383
 }
